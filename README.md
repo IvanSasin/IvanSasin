@@ -36,7 +36,7 @@
 
 &nbsp; - Основні технології: Unity, C#  
 
-&nbsp; - \[GitHub репозиторій](git remote add origin https://github.com/IvanSasin/IvanSasin.git)  
+&nbsp; - \[GitHub репозиторій]([git remote add origin https://github.com/IvanSasin/IvanSasin.git](https://github.com/IvanSasin/github_examnple_progect.git))  
 
 &nbsp; - Короткий опис: RPG/Action гра, де я практикувався у створенні сцен та логіки персонажа.
 
@@ -52,7 +52,7 @@
 
 \## 📫 Контакти
 
-\- Email: your\_email@example.com  
+\- Email: b.cuchmiyy@gmail.com  
 
 \- GitHub: \[https://github.com/IvanSasin](https://github.com/IvanSasin)  
 
