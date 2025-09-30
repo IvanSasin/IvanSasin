@@ -36,7 +36,7 @@
 
 &nbsp; - Основні технології: Unity, C#  
 
-&nbsp; - \[GitHub репозиторій](https://github.com/IvanSasin/github\_examnple\_progect)  
+&nbsp; - \[GitHub репозиторій](git remote add origin https://github.com/IvanSasin/IvanSasin.git)  
 
 &nbsp; - Короткий опис: RPG/Action гра, де я практикувався у створенні сцен та логіки персонажа.
 
